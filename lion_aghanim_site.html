@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>АГАНИМЫ ЛИОНА — DOTA 2</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Russo+One&family=Manrope:wght@400;600;800&display=swap');
+:root{--gold:#ffd36a;--red:#b72b35;--ink:#100d17;--panel:#211522;--violet:#8e58bd}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 15%,#4b1b2b 0,transparent 35%),radial-gradient(ellipse at 10% 70%,#291947 0,transparent 40%),var(--ink);color:#f8edf0;font-family:Manrope,Arial,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.13;background-image:linear-gradient(transparent 96%,#d49c55 97%),linear-gradient(90deg,transparent 96%,#d49c55 97%);background-size:42px 42px;mask-image:linear-gradient(#000,transparent 80%);z-index:-1}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 7vw;border-bottom:1px solid #ffffff20;background:#100d17cc;position:sticky;top:0;backdrop-filter:blur(12px);z-index:5}
+.logo{font:22px 'Russo One';letter-spacing:2px;color:var(--gold)}nav{display:flex;gap:24px}nav a{color:#d9cbd4;text-decoration:none;font-size:13px;font-weight:800;text-transform:uppercase}nav a:hover{color:var(--gold)}
+.hero{min-height:84vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:30px;padding:70px 9vw;position:relative}
+.eyebrow{color:var(--gold);letter-spacing:4px;font-size:12px;font-weight:800}.hero h1{font:clamp(54px,8vw,112px)/.9 'Russo One';margin:20px 0;text-transform:uppercase;text-shadow:5px 5px #5b1827}.hero h1 span{color:var(--gold);display:block}.hero p{max-width:530px;color:#cbbcc8;line-height:1.8}
+.cta{display:inline-block;margin-top:22px;padding:15px 25px;background:linear-gradient(135deg,#e9b64e,#a74732);color:#1a1016;text-decoration:none;font-weight:900;letter-spacing:1px;clip-path:polygon(0 0,92% 0,100% 25%,100% 100%,8% 100%,0 75%)}
+.portrait{height:570px;max-height:70vh;position:relative;display:grid;place-items:center}
+.aura{position:absolute;width:min(36vw,430px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#ffbd4d55,#b52e4b22 48%,transparent 70%);filter:blur(8px);animation:pulse 3s infinite alternate}
+@keyframes pulse{to{transform:scale(1.13);opacity:.65}}
+.orb{position:relative;width:min(30vw,340px);aspect-ratio: .75;border:3px solid #d59a50;border-radius:48% 48% 38% 38%;background:linear-gradient(145deg,#4a2038,#17101f 65%);box-shadow:0 0 70px #bd3b4b66,inset 0 0 45px #f0ad4933;display:flex;align-items:center;justify-content:center;flex-direction:column;clip-path:polygon(50% 0,87% 14%,100% 72%,72% 100%,28% 100%,0 72%,13% 14%)}
+.orb:before{content:"";position:absolute;inset:16px;border:1px solid #e8b65b88;clip-path:inherit}
+.face{font-size:clamp(80px,13vw,150px);filter:drop-shadow(0 0 20px #ffb84e);z-index:1}.claw{font-size:48px;color:var(--gold);z-index:1;letter-spacing:10px}.sigil{position:absolute;color:#ffca66;font:16px 'Russo One';letter-spacing:5px;bottom:7%;text-shadow:0 0 20px #ff9d42}
+section{padding:80px 9vw}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:32px}.section-head h2{font:clamp(30px,5vw,52px) 'Russo One';margin:0}.section-head small{color:var(--gold);letter-spacing:3px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:linear-gradient(145deg,#2c1b2b,#17121d);border:1px solid #bd8a4c55;padding:24px;min-height:205px;position:relative;overflow:hidden;transition:.25s}.card:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 14px 40px #0008}.card:after{content:"✦";position:absolute;right:15px;bottom:-35px;font-size:110px;color:#e3a84a12}.item-icon{font-size:34px}.card h3{font:19px 'Russo One';color:var(--gold);margin:14px 0 8px}.card p{color:#c8b9c5;font-size:13px;line-height:1.65;margin:0}
+.banner{margin:0 9vw;padding:38px;background:linear-gradient(100deg,#6b2334,#301b3e);border:1px solid #dca957;display:flex;align-items:center;justify-content:space-between;gap:20px}.banner strong{font:clamp(22px,4vw,38px) 'Russo One';color:var(--gold)}.banner span{font-size:13px;color:#f0dce5}
+.ritual{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.quote{font:clamp(24px,4vw,42px)/1.2 'Russo One';color:#f4d18a}.quote em{color:#d65b69;font-style:normal}.counter{background:#1d1523;border:1px solid #9b6a45;padding:28px}.counter b{font:48px 'Russo One';color:var(--gold);display:block}.counter button{background:var(--gold);border:0;padding:12px 18px;font-weight:900;cursor:pointer;margin-top:14px}
+footer{text-align:center;padding:45px 20px;color:#9e8d9c;border-top:1px solid #ffffff1a;font-size:12px}footer b{color:var(--gold)}
+@media(max-width:760px){header{padding:18px 5vw}nav{gap:10px}nav a{font-size:10px}.hero{grid-template-columns:1fr;padding:55px 7vw}.portrait{height:360px}.orb{width:230px}.grid{grid-template-columns:1fr}.ritual{grid-template-columns:1fr}.banner{margin:0 6vw;display:block}.section-head{display:block}.section-head small{display:block;margin-top:10px}}
+</style>
+</head>
+<body>
+<header><div class="logo">✦ LION / AGHANIM ✦</div><nav><a href="#relics">Реликвии</a><a href="#power">Сила</a><a href="#ritual">Ритуал</a></nav></header>
+<main>
+<section class="hero">
+<div><div class="eyebrow">DOTA 2 • МАГИЯ • ХАОС</div><h1>ЛИОН<span>АГАНИМ!</span></h1><p>Добро пожаловать в святилище демонического колдуна. Здесь каждый угол пропитан магией, каждый пиксель усилен Аганимом, а даже воздух требует дополнительный слот.</p><a class="cta" href="#relics">ОТКРЫТЬ АРСЕНАЛ</a></div>
+<div class="portrait"><div class="aura"></div><div class="orb"><div class="face">👹</div><div class="claw">✦ ✦ ✦</div></div><div class="sigil">FINGER OF DEATH</div></div>
+</section>
+<div class="banner"><div><strong>АГАНИМЫ. АГАНИМЫ. АГАНИМЫ.</strong><br><span>Если кажется, что их уже слишком много — добавь ещё один.</span></div><div style="font-size:55px">💎💎💎</div></div>
+<section id="relics"><div class="section-head"><h2>АРСЕНАЛ АГАНИМА</h2><small>СЛОТОВ НЕ ХВАТАЕТ</small></div><div class="grid">
+<div class="card"><div class="item-icon">💎</div><h3>АГАНИМ СКИПЕТР</h3><p>Классика жанра. Усиливает магию, ауру и желание купить ещё один скипетр.</p></div>
+<div class="card"><div class="item-icon">🟣</div><h3>АГАНИМ ШАРД</h3><p>Маленький, но крайне важный. Лежит рядом с большим Аганимом и охраняет его.</p></div>
+<div class="card"><div class="item-icon">🔮</div><h3>АГАНИМ В КАРМАНЕ</h3><p>На случай, если инвентарь заполнен. Карман тоже теперь инвентарь.</p></div>
+<div class="card"><div class="item-icon">✨</div><h3>АГАНИМ В БОТИНКЕ</h3><p>Каждый шаг оставляет магический след. Скорость передвижения: легендарная.</p></div>
+<div class="card"><div class="item-icon">💠</div><h3>АГАНИМ ДЛЯ АГАНИМА</h3><p>Усиливает остальные Аганимы. Да, это уже начинает выходить из-под контроля.</p></div>
+<div class="card"><div class="item-icon">♾️</div><h3>АГАНИМ БЕСКОНЕЧНОСТИ</h3><p>Последний слот? Не проблема. Он открывает ещё шесть слотов. И ещё шесть.</p></div>
+</div></section>
+<section id="power"><div class="section-head"><h2>МАГИЯ ЛИОНА</h2><small>ПОЛНОЕ ПЕРЕНАСЫЩЕНИЕ</small></div><div class="grid">
+<div class="card"><div class="item-icon">🖐️</div><h3>EARTH SPIKE</h3><p>Земля дрожит. Под землёй обнаружен ещё один Аганим.</p></div>
+<div class="card"><div class="item-icon">🌀</div><h3>HEX</h3><p>Превращает противника в беззащитное существо. И в коллекционера Аганимов.</p></div>
+<div class="card"><div class="item-icon">⚡</div><h3>MANA DRAIN</h3><p>Забирает ману. Освободившееся место в душе занимает Аганим.</p></div>
+<div class="card"><div class="item-icon">☠️</div><h3>FINGER OF DEATH</h3><p>Мощный магический удар. После применения на земле появляется сияющий Аганим.</p></div>
+<div class="card"><div class="item-icon">💜</div><h3>АГАНИМ-АУРА</h3><p>Все союзники в радиусе видимости начинают подозрительно блестеть.</p></div>
+<div class="card"><div class="item-icon">🌌</div><h3>АГАНИМ-РЕАЛЬНОСТЬ</h3><p>Теперь даже меню, фон и этот текст официально усилены Аганимом.</p></div>
+</div></section>
+<section id="ritual"><div class="ritual"><div><div class="eyebrow">ДРЕВНИЙ ОБРЯД</div><div class="quote">«БОЛЬШЕ АГАНИМА — <em>БОЛЬШЕ МОЩИ.</em>»</div><p style="color:#bbaeba;line-height:1.8">Нажми кнопку, чтобы призвать ещё один Аганим в это измерение. Осторожно: остановить процесс уже невозможно.</p></div><div class="counter"><span style="color:#bbaeba">ПРИЗВАНО АГАНИМОВ</span><b id="count">999</b><span id="status" style="color:#d5a6bf">Ритуал стабилен… пока что.</span><br><button onclick="summon()">+ ПРИЗВАТЬ АГАНИМ</button></div></div></section>
+</main>
+<footer><b>✦ LION Aghanim Cult ✦</b><br><br>Фанатская шуточная страница по Dota 2. Неофициальный проект, не связан с Valve.</footer>
+<script>
+let count=999;
+function summon(){count++;document.getElementById('count').textContent=count.toLocaleString('ru-RU');document.getElementById('status').textContent=count%10===0?'АГАНИМЫ ЗАПОЛНЯЮТ ВСЁ!':'Ещё один. Идеально.';document.body.style.setProperty('--violet',count%2?'#b45bd0':'#8e58bd');}
+</script>
+</body></html>
